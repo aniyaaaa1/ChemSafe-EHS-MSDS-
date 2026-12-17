@@ -1,0 +1,6 @@
+{
+  "name": "ChemSafe EHS — 화학물질 MSDS 및 특수건강검진 통합관리",
+  "description": "안전보건관리자를 위한 화학물질 MSDS 조회, 근로자 특수건강검진 유효기간 관리 및 공장 출입 제한 리스크 예방 시스템",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
